@@ -1,0 +1,352 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\danka\\source\\repos\\Cinema\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|C:\\Users\\danka\\source\\repos\\Cinema\\cinema\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|solutionrelative:cinema\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|c:\\users\\danka\\source\\repos\\cinema\\cinema\\data\\filmrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|solutionrelative:cinema\\data\\filmrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|C:\\Users\\danka\\source\\repos\\Cinema\\cinema\\forms\\filmeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|solutionrelative:cinema\\forms\\filmeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|C:\\Users\\danka\\source\\repos\\Cinema\\cinema\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|solutionrelative:cinema\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|C:\\Users\\danka\\source\\repos\\Cinema\\cinema\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|solutionrelative:cinema\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|C:\\Users\\danka\\source\\repos\\Cinema\\cinema\\forms\\filmsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|solutionrelative:cinema\\forms\\filmsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|C:\\Users\\danka\\source\\repos\\Cinema\\cinema\\models\\films.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|solutionrelative:cinema\\models\\films.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|C:\\Users\\danka\\source\\repos\\Cinema\\cinema\\forms\\filmsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|solutionrelative:cinema\\forms\\filmsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|C:\\Users\\danka\\source\\repos\\Cinema\\cinema\\data\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|solutionrelative:cinema\\data\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|C:\\Users\\danka\\source\\repos\\Cinema\\cinema\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|solutionrelative:cinema\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|C:\\Users\\danka\\source\\repos\\Cinema\\cinema\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|solutionrelative:cinema\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|C:\\Users\\danka\\source\\repos\\Cinema\\cinema\\forms\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|solutionrelative:cinema\\forms\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|C:\\Users\\danka\\source\\repos\\Cinema\\cinema\\forms\\filmeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|solutionrelative:cinema\\forms\\filmeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|C:\\Users\\danka\\source\\repos\\Cinema\\cinema\\data\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|solutionrelative:cinema\\data\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|C:\\Users\\danka\\source\\repos\\Cinema\\cinema\\forms\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|solutionrelative:cinema\\forms\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|C:\\Users\\danka\\source\\repos\\Cinema\\cinema\\services\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|solutionrelative:cinema\\services\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|C:\\Users\\danka\\source\\repos\\Cinema\\cinema\\forms\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|solutionrelative:cinema\\forms\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|C:\\Users\\danka\\source\\repos\\Cinema\\cinema\\forms\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|solutionrelative:cinema\\forms\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|C:\\Users\\danka\\source\\repos\\Cinema\\cinema\\forms\\mainform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|solutionrelative:cinema\\forms\\mainform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|C:\\Users\\danka\\source\\repos\\Cinema\\cinema\\data\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|solutionrelative:cinema\\data\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|C:\\Users\\danka\\source\\repos\\Cinema\\cinema\\services\\captchaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56914C18-B70A-49E5-B1D2-7DC65A7FBDB8}|Cinema\\Cinema.csproj|solutionrelative:cinema\\services\\captchaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Program.cs",
+              "RelativeDocumentMoniker": "Cinema\\Program.cs",
+              "ToolTip": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Program.cs",
+              "RelativeToolTip": "Cinema\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T18:29:27.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "Cinema\\Forms\\MainForm.cs",
+              "ToolTip": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Cinema\\Forms\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T18:18:02.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FilmEditForm.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\FilmEditForm.cs",
+              "RelativeDocumentMoniker": "Cinema\\Forms\\FilmEditForm.cs",
+              "ToolTip": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\FilmEditForm.cs",
+              "RelativeToolTip": "Cinema\\Forms\\FilmEditForm.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwF4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T13:38:51.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FilmRepository.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Data\\FilmRepository.cs",
+              "RelativeDocumentMoniker": "Cinema\\Data\\FilmRepository.cs",
+              "ToolTip": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Data\\FilmRepository.cs",
+              "RelativeToolTip": "Cinema\\Data\\FilmRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T13:08:38.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "Cinema\\Forms\\MainForm.cs",
+              "ToolTip": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\MainForm.cs",
+              "RelativeToolTip": "Cinema\\Forms\\MainForm.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAADgvy0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T18:54:59.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FilmsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\FilmsForm.cs",
+              "RelativeDocumentMoniker": "Cinema\\Forms\\FilmsForm.cs",
+              "ToolTip": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\FilmsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Cinema\\Forms\\FilmsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T13:37:41.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FilmsForm.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\FilmsForm.cs",
+              "RelativeDocumentMoniker": "Cinema\\Forms\\FilmsForm.cs",
+              "ToolTip": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\FilmsForm.cs",
+              "RelativeToolTip": "Cinema\\Forms\\FilmsForm.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T13:37:43.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Films.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Models\\Films.cs",
+              "RelativeDocumentMoniker": "Cinema\\Models\\Films.cs",
+              "ToolTip": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Models\\Films.cs",
+              "RelativeToolTip": "Cinema\\Models\\Films.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T13:03:55.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DatabaseInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Data\\DatabaseInitializer.cs",
+              "RelativeDocumentMoniker": "Cinema\\Data\\DatabaseInitializer.cs",
+              "ToolTip": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Data\\DatabaseInitializer.cs",
+              "RelativeToolTip": "Cinema\\Data\\DatabaseInitializer.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T13:40:43.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "Cinema\\Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\LoginForm.cs",
+              "RelativeToolTip": "Cinema\\Forms\\LoginForm.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwDsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T18:24:46.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "Cinema\\Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Cinema\\Forms\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T18:17:46.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegisterForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "Cinema\\Forms\\RegisterForm.cs",
+              "ToolTip": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\RegisterForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Cinema\\Forms\\RegisterForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T16:10:25.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FilmEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\FilmEditForm.cs",
+              "RelativeDocumentMoniker": "Cinema\\Forms\\FilmEditForm.cs",
+              "ToolTip": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\FilmEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Cinema\\Forms\\FilmEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T13:38:27.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Data\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Cinema\\Data\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Data\\UserRepository.cs",
+              "RelativeToolTip": "Cinema\\Data\\UserRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T15:39:50.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RegisterForm.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "Cinema\\Forms\\RegisterForm.cs",
+              "ToolTip": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\RegisterForm.cs",
+              "RelativeToolTip": "Cinema\\Forms\\RegisterForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T16:13:22.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Services\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "Cinema\\Services\\PasswordHasher.cs",
+              "ToolTip": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Services\\PasswordHasher.cs",
+              "RelativeToolTip": "Cinema\\Services\\PasswordHasher.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T15:38:34.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "Cinema\\Forms\\MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\MainForm.Designer.cs",
+              "RelativeToolTip": "Cinema\\Forms\\MainForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T16:43:12.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainForm.resx",
+              "DocumentMoniker": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\MainForm.resx",
+              "RelativeDocumentMoniker": "Cinema\\Forms\\MainForm.resx",
+              "ToolTip": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\MainForm.resx",
+              "RelativeToolTip": "Cinema\\Forms\\MainForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-05-30T16:43:13.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Database.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Data\\Database.cs",
+              "RelativeDocumentMoniker": "Cinema\\Data\\Database.cs",
+              "ToolTip": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Data\\Database.cs",
+              "RelativeToolTip": "Cinema\\Data\\Database.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T13:37:10.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "Cinema\\Forms\\LoginForm.Designer.cs",
+              "ToolTip": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Forms\\LoginForm.Designer.cs",
+              "RelativeToolTip": "Cinema\\Forms\\LoginForm.Designer.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAMwGEAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T22:03:28.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CaptchaService.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Services\\CaptchaService.cs",
+              "RelativeDocumentMoniker": "Cinema\\Services\\CaptchaService.cs",
+              "ToolTip": "C:\\Users\\danka\\source\\repos\\Cinema\\Cinema\\Services\\CaptchaService.cs",
+              "RelativeToolTip": "Cinema\\Services\\CaptchaService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T19:39:02.943Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
